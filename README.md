@@ -32,7 +32,7 @@ If the action shows a warning triangle, the monitor did not answer. Check that D
 No data leaves your computer.
 
 ## Need more?
-[Monitor Brightness Plus](https://github.com/NiQzen/monitor-brightness-plus-by-niqzen) adds increase/decrease keys (hold to repeat), fixed levels, cycling through levels, the current level shown on the key, and Windows Night Light control on keys and dials.
+[Monitor Brightness Plus](https://github.com/NiQzen/monitor-brightness-plus) adds increase/decrease keys (hold to repeat), fixed levels, cycling through levels, the current level shown on the key, and Windows Night Light control on keys and dials.
 
 ## Release notes
 
